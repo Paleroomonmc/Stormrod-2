@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "stormrod",
+  "version": "${version}",
+  "name": "Storm Rod",
+  "description": "A fishing rod that calls down lightning where you aim when you reel it in.",
+  "environment": "*",
+  "entrypoints": { "main": [ "com.example.stormrod.StormRodMod" ] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
